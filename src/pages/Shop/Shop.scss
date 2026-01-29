@@ -1,0 +1,45 @@
+.shop {
+  position: relative;
+  padding-block: 170px 120px;
+
+  &::before {
+    position: absolute;
+    inset: 0;
+    max-height: 160px;
+    background-image: url('../../assets/shop-background.webp');
+    background-repeat: repeat-x;
+    background-size: 440px;
+    background-position: top center;
+    pointer-events: none;
+    content: '';
+  }
+}
+
+.shop__title {
+  margin-block-end: 14px;
+}
+
+.shop__content {
+  display: grid;
+  gap: 10px;
+}
+
+.shop__block {
+  padding-inline-start: 16px;
+  overflow-x: auto;
+}
+
+.shop__subtitle {
+  margin-block-end: 9px;
+  font-size: 16px;
+}
+
+.shop__list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 160px;
+  gap: 10px;
+  padding-block-end: 8px;
+  padding-inline-end: 16px;
+  overflow-x: auto;
+}

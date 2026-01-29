@@ -1,0 +1,36 @@
+.menu {
+  position: fixed;
+  inset-block-end: 20px;
+  inset-inline-start: 16px;
+  z-index: 1;
+  width: calc(100% - 32px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 90px;
+  background-color: rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(16px);
+}
+
+.menu__link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+
+  &.active {
+    &::before {
+      position: absolute;
+      inset: -3px -14px;
+      background-color: rgba(255, 255, 255, 0.12);
+      border-radius: 26px;
+      content: '';
+    }
+  }
+}

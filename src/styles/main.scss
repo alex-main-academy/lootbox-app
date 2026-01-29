@@ -1,0 +1,41 @@
+body {
+  min-height: 100vh;
+  font-family: var(--main-font);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--primary-color);
+  background-image: url('../assets/backgound.webp');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+
+  &::before {
+    position: fixed;
+    inset-block-end: 0;
+    z-index: 1;
+    width: 100vw;
+    height: 87px;
+    background-image: url('../assets/layout-background.png');
+    background-repeat: repeat-x;
+    background-size: 100% auto;
+    background-position: center;
+    pointer-events: none;
+    content: '';
+  }
+}
+
+.title {
+  text-align: center;
+  font-size: 30px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.shop {
+  --container-padding-inline: 0 16px;
+}
